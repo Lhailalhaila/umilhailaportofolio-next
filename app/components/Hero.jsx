@@ -1,7 +1,7 @@
 export default function Hero() {
   return (
     <section className="hero">
-      <img src="/fotoo lhaila.jpeg" alt="Foto Profil" className="fotoo lhaila.jpeg" />
+      <img src="/fotoo lhaila.jpeg" alt="Foto Profil" className="hero-img" />
       <div className="hero-text">
         <h1>Halo, saya Lhaila!</h1>
         <p>
